@@ -2,8 +2,10 @@
 
 [![Minjae Kwon's GitHub stats](https://github-stats-extended.vercel.app/api/top-langs/?username=Isaac-Kwon&hide=mathematica&langs_count=5&layout=compact)](https://github.com/stats-organization/github-stats-extended)
 
-https://isaack.dev
-https://isaack.dev/physics
+https://isaack.dev  
+https://isaack.dev/physics  
+https://isaack.dev/pdf-reviewer  
+https://isaack.dev/LabelLoom  
 
 <!--
 **Isaac-Kwon/Isaac-Kwon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
