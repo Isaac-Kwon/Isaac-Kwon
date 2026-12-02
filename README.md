@@ -1,8 +1,12 @@
-### Minjae Isaac Kwon
+# Minjae Isaac Kwon
 
-[![Minjae Kwon's GitHub stats](https://github-stats-extended.vercel.app/api/top-langs/?username=Isaac-Kwon&hide=mathematica&langs_count=5&layout=compact)](https://github.com/stats-organization/github-stats-extended)
+Dottorando / Dipartamento di Fisica, Università degli Studi di Torino (UniTo), Italia
+
+Generalist, HEP(High Energy Physics) community in Republic of Korea.
 
 **Personal Website**: [https://isaack.dev](https://isaack.dev)  
+
+---
 
 **Physics Outreach Material**: [https://isaack.dev/physics](https://isaack.dev/physics) / [github:Isaac-Kwon/physics](physics)  
 Educational material covering essential concepts and techniques across several physics topics, including heavy-ion physics, dark matter, and neutrinos.
