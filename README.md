@@ -2,7 +2,7 @@
 
 _Dottorando_ / Dipartamento di Fisica, Università degli Studi di Torino (UniTo), Italia
 
-_Generalist, HEP(High Energy Physics) community in Republic of Korea._
+_Generalist, HEP(High Energy Physics; nuclear, particle and astro-physics) community in Republic of Korea._
 
 **Personal Website**: [https://isaack.dev](https://isaack.dev)  
 
