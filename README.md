@@ -4,6 +4,8 @@ _Dottorando_ / Dipartamento di Fisica, Università degli Studi di Torino (UniTo)
 
 _Generalist, HEP(High Energy Physics; nuclear-, particle- and astro-physics) community in Republic of Korea._
 
+_Amateur Radio Operator DS1UTD_
+
 **Personal Website**: [https://isaack.dev](https://isaack.dev)  
 
 ---
