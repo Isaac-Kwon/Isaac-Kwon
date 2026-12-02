@@ -2,25 +2,13 @@
 
 [![Minjae Kwon's GitHub stats](https://github-stats-extended.vercel.app/api/top-langs/?username=Isaac-Kwon&hide=mathematica&langs_count=5&layout=compact)](https://github.com/stats-organization/github-stats-extended)
 
-https://isaack.dev  
-https://isaack.dev/physics  
-https://isaack.dev/pdf-reviewer  
-https://isaack.dev/LabelLoom  
+**Personal Website**: [https://isaack.dev](https://isaack.dev)  
 
-<!--
-**Isaac-Kwon/Isaac-Kwon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Physics Outreach Material**: [https://isaack.dev/physics](https://isaack.dev/physics)  
+Educational material covering essential concepts and techniques across several physics topics, including heavy-ion physics, dark matter, and neutrinos.
 
+**Flagmark**: [https://flagmark.isaack.dev](https://flagmark.isaack.dev)  (was https://isaack.dev/pdf-reviewer)  
+A document reviewer I built for myself. Select text to quote it with its line number into per-page Markdown notes, then export a single .md file for people or LLMs. Features an email-ready format, LaTeX `lineno` support, and optional BYO-key AI. No accounts, no servers — all data and documents stay on your device.
 
-https://isaac-kwon.github.io/assets/files/MKWON_CV.pdf
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**LabelLoom**: [https://isaack.dev/LabelLoom](https://isaack.dev/LabelLoom)  
+A browser-based tool to design labels, name badges, and barcodes, and print them in bulk from a spreadsheet.
