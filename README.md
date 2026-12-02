@@ -1,8 +1,8 @@
 # Minjae Isaac Kwon
 
-Dottorando / Dipartamento di Fisica, Università degli Studi di Torino (UniTo), Italia
+_Dottorando_ / Dipartamento di Fisica, Università degli Studi di Torino (UniTo), Italia
 
-Generalist, HEP(High Energy Physics) community in Republic of Korea.
+_Generalist, HEP(High Energy Physics) community in Republic of Korea._
 
 **Personal Website**: [https://isaack.dev](https://isaack.dev)  
 
