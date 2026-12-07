@@ -18,3 +18,7 @@ A document reviewer I built for myself. Select text to quote it with its line nu
 
 **LabelLoom**: [https://isaack.dev/LabelLoom](https://isaack.dev/LabelLoom) / [github:Isaac-Kwon/LabelLoom](https://github.com/Isaac-Kwon/LabelLoom)  
 A browser-based tool to design labels, name badges, and barcodes, and print them in bulk from a spreadsheet.
+
+**Postapad**: [https://postapad.isaack.dev](https://postapad.isaack.dev) / [github:postapad/postapad](https://github.com/postapad/postapad)  
+A second brain that outlives the app. Postapad keeps your notes as plain Markdown files on your own device, so they stay readable in any editor, today or in twenty years. Works offline, in the browser or as a desktop app, with no account and no tracking.
+
