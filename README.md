@@ -22,3 +22,5 @@ A browser-based tool to design labels, name badges, and barcodes, and print them
 **Postapad**: [https://postapad.isaack.dev](https://postapad.isaack.dev) / [github:postapad/postapad](https://github.com/postapad/postapad)  
 A second brain that outlives the app. Postapad keeps your notes as plain Markdown files on your own device, so they stay readable in any editor, today or in twenty years. Works offline, in the browser or as a desktop app, with no account and no tracking.
 
+**Lawlean**: [https://isaack.dev/lawlean](https://isaack.dev/lawlean) / [github:Isaac-Kwon/lawlean](https://github.com/Isaac-Kwon/lawlean) Compiles Korean statutes, precedents, and full amendment history (legalize-kr) into reference graphs, formal/rule-based analyses, LLM-generated IRs, and Lean 4 code.
+
