@@ -10,6 +10,8 @@ _Amateur Radio Operator DS1UTD_
 
 ---
 
+대부분의 Repository 는 제가 필요해서 만드는 소프트웨어입니다. ~~재미로 하는것도 있음~~
+
 **Physics Outreach Material**: [https://isaack.dev/physics](https://isaack.dev/physics) / [github:Isaac-Kwon/physics](https://github.com/Isaac-Kwon/physics)  
 Educational material covering essential concepts and techniques across several physics topics, including heavy-ion physics, dark matter, and neutrinos.
 
